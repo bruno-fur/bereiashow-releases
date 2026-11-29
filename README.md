@@ -6,10 +6,8 @@ Controle de iluminação DMX para igrejas (Lumikit PRO 2).
 
 ### **[Abrir a página de download](https://bruno-fur.github.io/bereiashow-releases/)**
 
-Ou direto aqui no GitHub: [Releases → Latest](../../releases/latest) → em **Assets**, baixe
-`BereiaShow-Setup-<versão>.exe` e dê duplo clique. Não precisa de mais nada.
-
-Versões anteriores continuam disponíveis em [Releases](../../releases).
+Ou direto aqui no GitHub: [Releases → Latest](../../releases/latest) → em **Assets**, baixe o arquivo do Windows
+(`BereiaShow-Setup-<versão>.exe`) ou do Mac (`BereiaShow-macOS-<versão>.tar.gz`).
 
 ## Instalar
 
